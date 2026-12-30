@@ -1,6 +1,6 @@
 # Submitting to xai-org/plugin-marketplace (maintainer steps)
 
-1. Done: `nirholas/three-ws-3d-toolkit` is public and `@three-ws/3d-toolkit@0.1.1` is on npm (the plugin's MCP server runs it with `npx`).
+1. Done: `threews/three-ws-3d-toolkit` is public and `@three-ws/3d-toolkit@0.1.1` is on npm (the plugin's MCP server runs it with `npx`).
 2. On a machine with a few GB free (the index generator fetches every plugin in the catalog), run:
    ```bash
    bash listings/xai-plugin-marketplace/make-patch.sh eeb13c23b43ec0c3e611a7424493fe93cdc5b872   # the 0.1.1 release; with no argument it pins main's current HEAD

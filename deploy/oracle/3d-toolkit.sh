@@ -12,7 +12,7 @@
 #
 # Then, once, from the operator machine (not the server), give it its hostname:
 #   CF_API_TOKEN=... CF_ACCOUNT_ID=... bash deploy/oracle/tunnel-route.sh 3d-toolkit.three.ws http://3d-toolkit:8080
-# (tunnel-route.sh lives in nirholas/three.ws.)
+# (tunnel-route.sh lives in threews/three.ws.)
 #
 # What the container is allowed to do: it holds no secrets and stores nothing. It
 # downloads the https models users point it at (public addresses only, checked after
@@ -24,7 +24,7 @@ set -euo pipefail
 umask 077
 
 ROOT="${ROOT:-/opt/three-ws}"
-REPO="${TOOLKIT_REPO:-https://github.com/nirholas/three-ws-3d-toolkit}"
+REPO="${TOOLKIT_REPO:-https://github.com/threews/three-ws-3d-toolkit}"
 DIR="${ROOT}/3d-toolkit"
 SRC="${DIR}/src"
 NAME="3d-toolkit"

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build the xai-org/plugin-marketplace PR patch for three-ws-3d-toolkit.
-# Run AFTER nirholas/three-ws-3d-toolkit is public, from this folder:
+# Run AFTER threews/three-ws-3d-toolkit is public, from this folder:
 #   bash make-patch.sh            # pins the current HEAD of main
 #   bash make-patch.sh <sha>      # pins a specific public commit
 # Output: 0001-add-three-ws-3d-toolkit.patch next to this script. It appends one entry to
@@ -8,7 +8,7 @@
 # catalog CI checks (validate-catalog.py, generate-plugin-index.py --check).
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
-REPO_URL="https://github.com/nirholas/three-ws-3d-toolkit.git"
+REPO_URL="https://github.com/threews/three-ws-3d-toolkit.git"
 SHA="${1:-$(git ls-remote "${REPO_URL}" refs/heads/main | cut -f1)}"
 [[ "${SHA}" =~ ^[0-9a-f]{40}$ ]] || { echo "need a 40-hex commit sha, got '${SHA}'" >&2; exit 1; }
 WORK="$(mktemp -d)"

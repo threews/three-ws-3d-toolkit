@@ -241,7 +241,7 @@ Run these locally before opening the PR — they're exactly what CI checks:
   - A `homepage` and a clear `description`; brand-scoped `keywords`/`domains` (not generic terms — they power the plugin CTA) and a `category` where it helps discovery.
   - Local plugins include a `README.md` and a valid `.grok-plugin/plugin.json` manifest (`.claude-plugin/plugin.json` is also accepted for Claude-ecosystem plugins).
   - The plugin is licensed and the license is stated.
-- **"Source from your official org, not a personal account.** A branded plugin (`acme`) sourced from `some-personal-account/acme-thing` reads as a possible impersonation and *will* be questioned." ⚠ Our source would be `nirholas/three-ws-3d-toolkit`, a personal account carrying the `three.ws` brand. Either publish under a `three-ws` GitHub org, or explain in "Notes for reviewers" that `nirholas` owns three.ws (`github.com/nirholas/three.ws`, `https://three.ws`).
+- **"Source from your official org, not a personal account.** A branded plugin (`acme`) sourced from `some-personal-account/acme-thing` reads as a possible impersonation and *will* be questioned." ⚠ Our source would be `threews/three-ws-3d-toolkit`, a personal account carrying the `three.ws` brand. Either publish under a `three-ws` GitHub org, or explain in "Notes for reviewers" that `nirholas` owns three.ws (`github.com/threews/three.ws`, `https://three.ws`).
 - **Keep `keywords` and `domains` brand-scoped.** *"generic terms like `postgres`, `database`, `api`, `cli`, or `deploy` get pushed back."* Bare `gltf`, `three.js` or `3d` will likely be pushed back. Accepted precedents are product-scoped phrases: unity's `"shader graph"`, `"ui toolkit"`; html-css-to-image's `"url screenshot"`, `"open graph image"`. `domains` must be hosts the product owns, so use `three.ws` and `3d-toolkit.three.ws`.
 - **Security expectations** (rejected or sent back):
   - `curl | bash`, *downloading and running binaries*, `eval` of remote content, or `postinstall` scripts that fetch and execute code.
@@ -371,9 +371,9 @@ Provide a comprehensive explanation of the given Stripe error code or error mess
 **Install and test commands** (`09-plugins.md`):
 
 ```bash
-grok plugin marketplace add nirholas/three-ws-3d-toolkit        # GitHub shorthand; needs .grok-plugin/marketplace.json (or .claude-plugin/marketplace.json) in the repo
+grok plugin marketplace add threews/three-ws-3d-toolkit        # GitHub shorthand; needs .grok-plugin/marketplace.json (or .claude-plugin/marketplace.json) in the repo
 grok plugin install three-ws-3d-toolkit --trust                  # from an added marketplace
-grok plugin install nirholas/three-ws-3d-toolkit --trust         # straight from the repo (owner/repo, owner/repo@<sha>, owner/repo#subdir, git URL, local path)
+grok plugin install threews/three-ws-3d-toolkit --trust         # straight from the repo (owner/repo, owner/repo@<sha>, owner/repo#subdir, git URL, local path)
 grok plugin list [--json] ; grok plugin details <name> ; grok plugin enable|disable <name> ; grok plugin update [<name>] ; grok plugin uninstall <name>
 grok plugin validate ./ ; grok inspect --json
 grok mcp doctor [<name>] [--json]
@@ -905,7 +905,7 @@ A `CLAUDE.md` at the plugin root is **not** loaded, and the validator warns abou
   - `{"source":"npm","package":…,"version?","registry?"}` (installed **without running install scripts**)
   - `{"source":"archive","url":…,"sha256":…}`
   - `{"source":"command",…}`
-- Install: `claude plugin marketplace add nirholas/three-ws-3d-toolkit`, then `claude plugin install three-ws-3d-toolkit@<marketplace-name>`. In a session, use `/plugin marketplace add …` and `/plugin install …`.
+- Install: `claude plugin marketplace add threews/three-ws-3d-toolkit`, then `claude plugin install three-ws-3d-toolkit@<marketplace-name>`. In a session, use `/plugin marketplace add …` and `/plugin install …`.
 - Validate with `claude plugin validate .` (the marketplace dir) and `claude plugin validate <plugin dir>`.
 
 Verbatim minimal marketplace from the docs:
@@ -957,7 +957,7 @@ Real single-repo precedent, verbatim (modern-web-guidance `.claude-plugin/market
 three-ws-3d-toolkit/                      # repo root = plugin root (Cursor form requires repo-root plugin; xAI uses url source without `path`)
 ├── .grok-plugin/
 │   ├── plugin.json                       # Grok CLI manifest (read 2nd after a root plugin.json — so NO root plugin.json)
-│   └── marketplace.json                  # self-marketplace so `grok plugin marketplace add nirholas/three-ws-3d-toolkit` works; plugin source "./"
+│   └── marketplace.json                  # self-marketplace so `grok plugin marketplace add threews/three-ws-3d-toolkit` works; plugin source "./"
 ├── .claude-plugin/
 │   ├── plugin.json                       # Claude Code manifest (also Grok fallback, xAI index fallback, directory fallback)
 │   └── marketplace.json                  # self-marketplace for `claude plugin marketplace add`; plugin source "./"
@@ -1026,8 +1026,8 @@ three-ws-3d-toolkit/                      # repo root = plugin root (Cursor form
   "version": "0.1.0",
   "description": "<one clear sentence>",
   "author": { "name": "three.ws", "url": "https://three.ws" },
-  "homepage": "https://github.com/nirholas/three-ws-3d-toolkit",
-  "repository": "https://github.com/nirholas/three-ws-3d-toolkit",
+  "homepage": "https://github.com/threews/three-ws-3d-toolkit",
+  "repository": "https://github.com/threews/three-ws-3d-toolkit",
   "license": "MIT",
   "keywords": ["three.ws", "..."],
   "logo": "assets/logo.svg"
@@ -1046,8 +1046,8 @@ three-ws-3d-toolkit/                      # repo root = plugin root (Cursor form
   "version": "0.1.0",
   "description": "<same sentence>",
   "author": { "name": "three.ws", "url": "https://three.ws" },
-  "homepage": "https://github.com/nirholas/three-ws-3d-toolkit",
-  "repository": "https://github.com/nirholas/three-ws-3d-toolkit",
+  "homepage": "https://github.com/threews/three-ws-3d-toolkit",
+  "repository": "https://github.com/threews/three-ws-3d-toolkit",
   "license": "MIT",
   "keywords": ["..."]
 }
@@ -1065,8 +1065,8 @@ three-ws-3d-toolkit/                      # repo root = plugin root (Cursor form
   "version": "0.1.0",
   "description": "<same sentence>",
   "author": { "name": "three.ws" },
-  "homepage": "https://github.com/nirholas/three-ws-3d-toolkit",
-  "repository": "https://github.com/nirholas/three-ws-3d-toolkit",
+  "homepage": "https://github.com/threews/three-ws-3d-toolkit",
+  "repository": "https://github.com/threews/three-ws-3d-toolkit",
   "license": "MIT",
   "logo": "assets/logo.svg",
   "keywords": ["..."],
@@ -1118,10 +1118,10 @@ three-ws-3d-toolkit/                      # repo root = plugin root (Cursor form
   "category": "development",
   "source": {
     "source": "url",
-    "url": "https://github.com/nirholas/three-ws-3d-toolkit.git",
-    "sha": "<git ls-remote https://github.com/nirholas/three-ws-3d-toolkit.git HEAD>"
+    "url": "https://github.com/threews/three-ws-3d-toolkit.git",
+    "sha": "<git ls-remote https://github.com/threews/three-ws-3d-toolkit.git HEAD>"
   },
-  "homepage": "https://github.com/nirholas/three-ws-3d-toolkit",
+  "homepage": "https://github.com/threews/three-ws-3d-toolkit",
   "keywords": ["three.ws", "three.ws 3d toolkit", "..."],
   "domains": ["three.ws", "3d-toolkit.three.ws"]
 }
@@ -1206,7 +1206,7 @@ three-ws-3d-toolkit/                      # repo root = plugin root (Cursor form
   - Contact email.
   - **Logo URL (required, http(s), 1:1 SVG or PNG with a background plate).**
   - Description.
-  - Repo `https://github.com/nirholas/three-ws-3d-toolkit` (no `.git`).
+  - Repo `https://github.com/threews/three-ws-3d-toolkit` (no `.git`).
   - Website `https://three.ws`.
 - [ ] xAI PR:
   - One entry appended.

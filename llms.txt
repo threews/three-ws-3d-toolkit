@@ -15,34 +15,34 @@ Key facts:
 
 ## Docs
 
-- [README](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/README.md): overview, install per host, tools, probe checks, formats, benchmarks, live agent run, configuration, FAQ
-- [Build notes](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/docs/BUILD-NOTES.md): design decisions, test results, Docker checks, review findings and known limits
-- [Benchmark results](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/bench/RESULTS.md): optimize_model sizes and SSIM, and time per tool on five Khronos models
-- [Remote deploy runbook](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/deploy/RUNBOOK.md): hosted Streamable HTTP server, limits and egress rules
-- [Security policy](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/SECURITY.md): how to report a vulnerability and what is in scope
-- [Third-party licenses](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/docs/LICENSES.md): licence audit of every dependency
+- [README](https://github.com/threews/three-ws-3d-toolkit/blob/main/README.md): overview, install per host, tools, probe checks, formats, benchmarks, live agent run, configuration, FAQ
+- [Build notes](https://github.com/threews/three-ws-3d-toolkit/blob/main/docs/BUILD-NOTES.md): design decisions, test results, Docker checks, review findings and known limits
+- [Benchmark results](https://github.com/threews/three-ws-3d-toolkit/blob/main/bench/RESULTS.md): optimize_model sizes and SSIM, and time per tool on five Khronos models
+- [Remote deploy runbook](https://github.com/threews/three-ws-3d-toolkit/blob/main/deploy/RUNBOOK.md): hosted Streamable HTTP server, limits and egress rules
+- [Security policy](https://github.com/threews/three-ws-3d-toolkit/blob/main/SECURITY.md): how to report a vulnerability and what is in scope
+- [Third-party licenses](https://github.com/threews/three-ws-3d-toolkit/blob/main/docs/LICENSES.md): licence audit of every dependency
 
 ## Source
 
-- [src/server.ts](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/src/server.ts): MCP server and tool registration
-- [src/cli.ts](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/src/cli.ts): command line, transports and install-browser
-- [src/tools/](https://github.com/nirholas/three-ws-3d-toolkit/tree/main/src/tools): one module per tool (render, analyze, validate, budget, optimize, convert, compare, screenshot, embed, audit)
-- [renderer/render.js](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/renderer/render.js): three.js renderer that runs in headless Chromium on a virtual origin
-- [renderer/probe.js](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/renderer/probe.js): blank-canvas checks injected into the page under test
-- [src/security/paths.ts](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/src/security/paths.ts): workspace sandbox
-- [src/security/ssrf.ts](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/src/security/ssrf.ts): SSRF guard with pinned DNS
-- [src/config.ts](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/src/config.ts): limits for local and remote mode
+- [src/server.ts](https://github.com/threews/three-ws-3d-toolkit/blob/main/src/server.ts): MCP server and tool registration
+- [src/cli.ts](https://github.com/threews/three-ws-3d-toolkit/blob/main/src/cli.ts): command line, transports and install-browser
+- [src/tools/](https://github.com/threews/three-ws-3d-toolkit/tree/main/src/tools): one module per tool (render, analyze, validate, budget, optimize, convert, compare, screenshot, embed, audit)
+- [renderer/render.js](https://github.com/threews/three-ws-3d-toolkit/blob/main/renderer/render.js): three.js renderer that runs in headless Chromium on a virtual origin
+- [renderer/probe.js](https://github.com/threews/three-ws-3d-toolkit/blob/main/renderer/probe.js): blank-canvas checks injected into the page under test
+- [src/security/paths.ts](https://github.com/threews/three-ws-3d-toolkit/blob/main/src/security/paths.ts): workspace sandbox
+- [src/security/ssrf.ts](https://github.com/threews/three-ws-3d-toolkit/blob/main/src/security/ssrf.ts): SSRF guard with pinned DNS
+- [src/config.ts](https://github.com/threews/three-ws-3d-toolkit/blob/main/src/config.ts): limits for local and remote mode
 
 ## Agent skills and commands
 
-- [skills/web-3d-debugging/SKILL.md](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/skills/web-3d-debugging/SKILL.md): decision tree for blank, black, invisible or slow 3D scenes
-- [skills/gltf-asset-pipeline/SKILL.md](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/skills/gltf-asset-pipeline/SKILL.md): from a DCC export or download to a web-ready GLB
-- [skills/threejs-r3f-best-practices/SKILL.md](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/skills/threejs-r3f-best-practices/SKILL.md): three.js r187, React Three Fiber 9, drei 10, model-viewer 4
-- [skills/3d-performance-budgets/SKILL.md](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/skills/3d-performance-budgets/SKILL.md): budgets per platform with sources
-- [commands/](https://github.com/nirholas/three-ws-3d-toolkit/tree/main/commands): the five slash commands
+- [skills/web-3d-debugging/SKILL.md](https://github.com/threews/three-ws-3d-toolkit/blob/main/skills/web-3d-debugging/SKILL.md): decision tree for blank, black, invisible or slow 3D scenes
+- [skills/gltf-asset-pipeline/SKILL.md](https://github.com/threews/three-ws-3d-toolkit/blob/main/skills/gltf-asset-pipeline/SKILL.md): from a DCC export or download to a web-ready GLB
+- [skills/threejs-r3f-best-practices/SKILL.md](https://github.com/threews/three-ws-3d-toolkit/blob/main/skills/threejs-r3f-best-practices/SKILL.md): three.js r187, React Three Fiber 9, drei 10, model-viewer 4
+- [skills/3d-performance-budgets/SKILL.md](https://github.com/threews/three-ws-3d-toolkit/blob/main/skills/3d-performance-budgets/SKILL.md): budgets per platform with sources
+- [commands/](https://github.com/threews/three-ws-3d-toolkit/tree/main/commands): the five slash commands
 
 ## Optional
 
-- [AGENTS.md](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/AGENTS.md): instructions for AI coding agents working in this repo
-- [Plugin format research](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/docs/research/plugin-formats.md): Grok Build, Claude Code and Cursor plugin manifests
-- [Listing kit](https://github.com/nirholas/three-ws-3d-toolkit/blob/main/listings/README.md): marketplace copy, screenshots and the demo video
+- [AGENTS.md](https://github.com/threews/three-ws-3d-toolkit/blob/main/AGENTS.md): instructions for AI coding agents working in this repo
+- [Plugin format research](https://github.com/threews/three-ws-3d-toolkit/blob/main/docs/research/plugin-formats.md): Grok Build, Claude Code and Cursor plugin manifests
+- [Listing kit](https://github.com/threews/three-ws-3d-toolkit/blob/main/listings/README.md): marketplace copy, screenshots and the demo video

@@ -36,7 +36,7 @@ scp deploy/oracle/3d-toolkit.sh ubuntu@<oracle-vm>:/tmp/ && ssh ubuntu@<oracle-v
 # 2. Build and start it (pin a commit for reproducibility).
 ssh ubuntu@<oracle-vm> 'sudo bash /opt/three-ws/3d-toolkit.sh up <commit-sha>'   # a full commit hash or a branch name
 
-# 3. Give it its hostname on the site's tunnel (script from nirholas/three.ws).
+# 3. Give it its hostname on the site's tunnel (script from threews/three.ws).
 CF_API_TOKEN=... CF_ACCOUNT_ID=... bash deploy/oracle/tunnel-route.sh 3d-toolkit.three.ws http://3d-toolkit:8080
 ```
 

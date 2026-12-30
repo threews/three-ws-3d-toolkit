@@ -4,10 +4,10 @@
   "category": "development",
   "source": {
     "source": "url",
-    "url": "https://github.com/nirholas/three-ws-3d-toolkit.git",
+    "url": "https://github.com/threews/three-ws-3d-toolkit.git",
     "sha": "SET_BY_make-patch.sh"
   },
-  "homepage": "https://github.com/nirholas/three-ws-3d-toolkit",
+  "homepage": "https://github.com/threews/three-ws-3d-toolkit",
   "keywords": [
     "three.ws",
     "three.ws 3d toolkit",

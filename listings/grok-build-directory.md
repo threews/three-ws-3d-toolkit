@@ -9,7 +9,7 @@ The form was checked against the site's source (`cursor/community-plugins`, `app
 Go to https://grok-build.directory/plugins/new, sign in (GitHub, X or Google), choose the **Auto** tab and paste:
 
 ```
-https://github.com/nirholas/three-ws-3d-toolkit
+https://github.com/threews/three-ws-3d-toolkit
 ```
 
 The directory reads `.cursor-plugin/plugin.json` (its first match among `.plugin/`, `.cursor-plugin/`, `.claude-plugin/`) and `.mcp.json`, `skills/*/SKILL.md` and `commands/*.md`, and fills in the values below. Check that they match. If you use the **Manual** tab instead, paste them.
@@ -18,8 +18,8 @@ The directory reads `.cursor-plugin/plugin.json` (its first match among `.plugin
 |---|---|
 | Name | three.ws 3D Toolkit |
 | Description | See and fix web 3D: render, inspect, validate and optimize glTF/GLB models with visual proof, write three.js, React Three Fiber and model-viewer embeds, and find out why a three.js canvas is blank. |
-| Repository URL | https://github.com/nirholas/three-ws-3d-toolkit |
-| Homepage | https://github.com/nirholas/three-ws-3d-toolkit |
+| Repository URL | https://github.com/threews/three-ws-3d-toolkit |
+| Homepage | https://github.com/threews/three-ws-3d-toolkit |
 | Keywords | three.ws, three.ws 3d toolkit, gltf, glb, three.js, react-three-fiber, model-viewer, webgl, gltf validator, glb optimizer, three.js blank canvas, 3d |
 | Logo | Auto uses `assets/logo.svg` from the manifest; to upload one instead, use `listings/assets/logo.png` (512×512, 24 KB) |
 

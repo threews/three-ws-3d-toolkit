@@ -71,7 +71,7 @@ Five Khronos sample models on a 4-core VM with no GPU: [bench/RESULTS.md](../ben
 
 ## Live agent run (Grok Build)
 
-Grok Build 1.0.116, model `grok-4.20-0309-non-reasoning`, headless (`grok -p … --output-format stream-json`). The plugin was installed the way users install it: `grok plugin marketplace add nirholas/three-ws-3d-toolkit`, `grok plugin install three-ws-3d-toolkit --trust`, `grok plugin enable three-ws-3d-toolkit`. Grok started the MCP server from the plugin's own `.mcp.json` (`npx -y @three-ws/3d-toolkit@0.1.0`). The package was not on npm yet, so a one-package local registry served the `npm pack` tarball, which also tested the publish artifact. The project was a three.js page with no lights and a 16.7 MB GLB (`demo/agent-project.mjs`).
+Grok Build 1.0.116, model `grok-4.20-0309-non-reasoning`, headless (`grok -p … --output-format stream-json`). The plugin was installed the way users install it: `grok plugin marketplace add threews/three-ws-3d-toolkit`, `grok plugin install three-ws-3d-toolkit --trust`, `grok plugin enable three-ws-3d-toolkit`. Grok started the MCP server from the plugin's own `.mcp.json` (`npx -y @three-ws/3d-toolkit@0.1.0`). The package was not on npm yet, so a one-package local registry served the `npm pack` tarball, which also tested the publish artifact. The project was a three.js page with no lights and a 16.7 MB GLB (`demo/agent-project.mjs`).
 
 Startup through Grok (`grok mcp doctor`): with an empty npm cache the handshake finished in 17 s (Grok's limit is 30 s); warm, 2 s.
 

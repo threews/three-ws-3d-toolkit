@@ -21,8 +21,8 @@ Submit at https://grok-bot.directory/submit?kind=app (sign in first). Form limit
 |---|---|
 | GitHub repository or MCP server URL | `https://3d-toolkit.three.ws/mcp` |
 | Name | three.ws 3D Toolkit |
-| Description | Let your Grok Bot look at 3D models. Send it a link to a .glb/.gltf/.obj/.stl/.ply and it can render the model from six angles, report triangles, textures, GPU memory, scale and problems, validate it with the Khronos glTF validator, check it against mobile/AR/VR budgets, optimize it with a visual before/after proof, and write three.js, React Three Fiber or model-viewer embed code. Hosted version of the open-source plugin github.com/nirholas/three-ws-3d-toolkit. No account needed. |
-| Logo URL | `https://raw.githubusercontent.com/nirholas/three-ws-3d-toolkit/main/assets/logo.png` |
-| Website | `https://github.com/nirholas/three-ws-3d-toolkit` |
+| Description | Let your Grok Bot look at 3D models. Send it a link to a .glb/.gltf/.obj/.stl/.ply and it can render the model from six angles, report triangles, textures, GPU memory, scale and problems, validate it with the Khronos glTF validator, check it against mobile/AR/VR budgets, optimize it with a visual before/after proof, and write three.js, React Three Fiber or model-viewer embed code. Hosted version of the open-source plugin github.com/threews/three-ws-3d-toolkit. No account needed. |
+| Logo URL | `https://raw.githubusercontent.com/threews/three-ws-3d-toolkit/main/assets/logo.png` |
+| Website | `https://github.com/threews/three-ws-3d-toolkit` |
 
 What the directory checks on that URL (`inspectMcpServer`), and what the server does: POST answers directly within 5 s (yes: stateless JSON responses), `initialize` on protocol 2025-06-18 (yes), `serverInfo.name/title/version/websiteUrl/icons` (yes), `tools/list` without auth (yes: 8 tools on the live server on 2026-12-19: `inspect_model`, `validate_model`, `check_budget`, `render_model`, `compare_models`, `optimize_model`, `convert_model`, `generate_embed`. `screenshot_scene` is added when `THREE_WS_3D_ALLOW_HOSTS` is set; `audit_models` needs files and is local only), landing page with title, `og:site_name`, description, apple-touch-icon (yes, `GET /` with `Accept: text/html`).
